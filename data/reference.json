@@ -1,0 +1,668 @@
+{
+ "policies": {
+  "POL3000": {
+   "policy_id": "POL3000",
+   "start_date": "2026-01-09",
+   "sum_insured": 150000
+  },
+  "POL3001": {
+   "policy_id": "POL3001",
+   "start_date": "2023-12-03",
+   "sum_insured": 150000
+  },
+  "POL3002": {
+   "policy_id": "POL3002",
+   "start_date": "2025-04-10",
+   "sum_insured": 600000
+  },
+  "POL3003": {
+   "policy_id": "POL3003",
+   "start_date": "2020-12-14",
+   "sum_insured": 300000
+  },
+  "POL3004": {
+   "policy_id": "POL3004",
+   "start_date": "2022-08-23",
+   "sum_insured": 600000
+  },
+  "POL3005": {
+   "policy_id": "POL3005",
+   "start_date": "2024-07-16",
+   "sum_insured": 150000
+  },
+  "POL3006": {
+   "policy_id": "POL3006",
+   "start_date": "2025-07-28",
+   "sum_insured": 600000
+  },
+  "POL3007": {
+   "policy_id": "POL3007",
+   "start_date": "2021-03-31",
+   "sum_insured": 600000
+  },
+  "POL3008": {
+   "policy_id": "POL3008",
+   "start_date": "2025-01-16",
+   "sum_insured": 600000
+  },
+  "POL3009": {
+   "policy_id": "POL3009",
+   "start_date": "2022-06-03",
+   "sum_insured": 300000
+  },
+  "POL3010": {
+   "policy_id": "POL3010",
+   "start_date": "2024-12-11",
+   "sum_insured": 600000
+  },
+  "POL3011": {
+   "policy_id": "POL3011",
+   "start_date": "2021-09-04",
+   "sum_insured": 150000
+  },
+  "POL3012": {
+   "policy_id": "POL3012",
+   "start_date": "2021-01-31",
+   "sum_insured": 150000
+  },
+  "POL3013": {
+   "policy_id": "POL3013",
+   "start_date": "2023-06-27",
+   "sum_insured": 600000
+  },
+  "POL3014": {
+   "policy_id": "POL3014",
+   "start_date": "2024-11-24",
+   "sum_insured": 150000
+  },
+  "POL3015": {
+   "policy_id": "POL3015",
+   "start_date": "2022-02-22",
+   "sum_insured": 600000
+  },
+  "POL3016": {
+   "policy_id": "POL3016",
+   "start_date": "2025-08-12",
+   "sum_insured": 150000
+  },
+  "POL3017": {
+   "policy_id": "POL3017",
+   "start_date": "2023-07-21",
+   "sum_insured": 150000
+  },
+  "POL3018": {
+   "policy_id": "POL3018",
+   "start_date": "2024-01-22",
+   "sum_insured": 600000
+  },
+  "POL3019": {
+   "policy_id": "POL3019",
+   "start_date": "2022-03-16",
+   "sum_insured": 300000
+  },
+  "POL3020": {
+   "policy_id": "POL3020",
+   "start_date": "2024-01-07",
+   "sum_insured": 150000
+  },
+  "POL3021": {
+   "policy_id": "POL3021",
+   "start_date": "2022-12-09",
+   "sum_insured": 600000
+  },
+  "POL3022": {
+   "policy_id": "POL3022",
+   "start_date": "2026-01-18",
+   "sum_insured": 600000
+  },
+  "POL3023": {
+   "policy_id": "POL3023",
+   "start_date": "2025-01-01",
+   "sum_insured": 600000
+  },
+  "POL3024": {
+   "policy_id": "POL3024",
+   "start_date": "2022-02-06",
+   "sum_insured": 150000
+  },
+  "POL3025": {
+   "policy_id": "POL3025",
+   "start_date": "2020-12-05",
+   "sum_insured": 600000
+  },
+  "POL3026": {
+   "policy_id": "POL3026",
+   "start_date": "2021-10-31",
+   "sum_insured": 600000
+  },
+  "POL3027": {
+   "policy_id": "POL3027",
+   "start_date": "2024-11-15",
+   "sum_insured": 150000
+  },
+  "POL3028": {
+   "policy_id": "POL3028",
+   "start_date": "2024-03-10",
+   "sum_insured": 600000
+  },
+  "POL3029": {
+   "policy_id": "POL3029",
+   "start_date": "2024-12-10",
+   "sum_insured": 150000
+  },
+  "POL3030": {
+   "policy_id": "POL3030",
+   "start_date": "2026-01-17",
+   "sum_insured": 150000
+  },
+  "POL3031": {
+   "policy_id": "POL3031",
+   "start_date": "2022-01-07",
+   "sum_insured": 300000
+  },
+  "POL3032": {
+   "policy_id": "POL3032",
+   "start_date": "2024-11-07",
+   "sum_insured": 150000
+  },
+  "POL3033": {
+   "policy_id": "POL3033",
+   "start_date": "2021-08-28",
+   "sum_insured": 300000
+  },
+  "POL3034": {
+   "policy_id": "POL3034",
+   "start_date": "2021-11-15",
+   "sum_insured": 150000
+  },
+  "POL3035": {
+   "policy_id": "POL3035",
+   "start_date": "2021-10-06",
+   "sum_insured": 600000
+  },
+  "POL3036": {
+   "policy_id": "POL3036",
+   "start_date": "2022-05-10",
+   "sum_insured": 150000
+  },
+  "POL3037": {
+   "policy_id": "POL3037",
+   "start_date": "2026-03-28",
+   "sum_insured": 600000
+  },
+  "POL3038": {
+   "policy_id": "POL3038",
+   "start_date": "2021-07-10",
+   "sum_insured": 600000
+  },
+  "POL3039": {
+   "policy_id": "POL3039",
+   "start_date": "2025-09-10",
+   "sum_insured": 600000
+  },
+  "POL3040": {
+   "policy_id": "POL3040",
+   "start_date": "2024-11-04",
+   "sum_insured": 600000
+  },
+  "POL3041": {
+   "policy_id": "POL3041",
+   "start_date": "2025-01-23",
+   "sum_insured": 600000
+  },
+  "POL3042": {
+   "policy_id": "POL3042",
+   "start_date": "2025-07-20",
+   "sum_insured": 600000
+  },
+  "POL3043": {
+   "policy_id": "POL3043",
+   "start_date": "2022-01-21",
+   "sum_insured": 150000
+  },
+  "POL3044": {
+   "policy_id": "POL3044",
+   "start_date": "2025-02-21",
+   "sum_insured": 300000
+  },
+  "POL3045": {
+   "policy_id": "POL3045",
+   "start_date": "2022-01-23",
+   "sum_insured": 300000
+  },
+  "POL3046": {
+   "policy_id": "POL3046",
+   "start_date": "2025-03-11",
+   "sum_insured": 300000
+  },
+  "POL3047": {
+   "policy_id": "POL3047",
+   "start_date": "2023-05-03",
+   "sum_insured": 150000
+  },
+  "POL3048": {
+   "policy_id": "POL3048",
+   "start_date": "2023-11-28",
+   "sum_insured": 300000
+  },
+  "POL3049": {
+   "policy_id": "POL3049",
+   "start_date": "2023-04-23",
+   "sum_insured": 150000
+  },
+  "POL3050": {
+   "policy_id": "POL3050",
+   "start_date": "2026-01-07",
+   "sum_insured": 600000
+  },
+  "POL3051": {
+   "policy_id": "POL3051",
+   "start_date": "2026-03-18",
+   "sum_insured": 150000
+  },
+  "POL3052": {
+   "policy_id": "POL3052",
+   "start_date": "2026-02-20",
+   "sum_insured": 150000
+  },
+  "POL3053": {
+   "policy_id": "POL3053",
+   "start_date": "2022-09-02",
+   "sum_insured": 600000
+  },
+  "POL3054": {
+   "policy_id": "POL3054",
+   "start_date": "2023-04-08",
+   "sum_insured": 300000
+  },
+  "POL3055": {
+   "policy_id": "POL3055",
+   "start_date": "2021-11-19",
+   "sum_insured": 600000
+  },
+  "POL3056": {
+   "policy_id": "POL3056",
+   "start_date": "2022-02-20",
+   "sum_insured": 300000
+  },
+  "POL3057": {
+   "policy_id": "POL3057",
+   "start_date": "2023-03-19",
+   "sum_insured": 300000
+  },
+  "POL3058": {
+   "policy_id": "POL3058",
+   "start_date": "2024-12-01",
+   "sum_insured": 600000
+  },
+  "POL3059": {
+   "policy_id": "POL3059",
+   "start_date": "2021-09-27",
+   "sum_insured": 150000
+  }
+ },
+ "claims_history": {
+  "POL3000": {
+   "prior_claims_24m": 4
+  },
+  "POL3001": {
+   "prior_claims_24m": 0
+  },
+  "POL3002": {
+   "prior_claims_24m": 0
+  },
+  "POL3003": {
+   "prior_claims_24m": 0
+  },
+  "POL3004": {
+   "prior_claims_24m": 1
+  },
+  "POL3005": {
+   "prior_claims_24m": 1
+  },
+  "POL3006": {
+   "prior_claims_24m": 0
+  },
+  "POL3007": {
+   "prior_claims_24m": 0
+  },
+  "POL3008": {
+   "prior_claims_24m": 0
+  },
+  "POL3009": {
+   "prior_claims_24m": 1
+  },
+  "POL3010": {
+   "prior_claims_24m": 0
+  },
+  "POL3011": {
+   "prior_claims_24m": 0
+  },
+  "POL3012": {
+   "prior_claims_24m": 1
+  },
+  "POL3013": {
+   "prior_claims_24m": 1
+  },
+  "POL3014": {
+   "prior_claims_24m": 1
+  },
+  "POL3015": {
+   "prior_claims_24m": 0
+  },
+  "POL3016": {
+   "prior_claims_24m": 1
+  },
+  "POL3017": {
+   "prior_claims_24m": 0
+  },
+  "POL3018": {
+   "prior_claims_24m": 0
+  },
+  "POL3019": {
+   "prior_claims_24m": 0
+  },
+  "POL3020": {
+   "prior_claims_24m": 0
+  },
+  "POL3021": {
+   "prior_claims_24m": 1
+  },
+  "POL3022": {
+   "prior_claims_24m": 1
+  },
+  "POL3023": {
+   "prior_claims_24m": 1
+  },
+  "POL3024": {
+   "prior_claims_24m": 1
+  },
+  "POL3025": {
+   "prior_claims_24m": 0
+  },
+  "POL3026": {
+   "prior_claims_24m": 1
+  },
+  "POL3027": {
+   "prior_claims_24m": 1
+  },
+  "POL3028": {
+   "prior_claims_24m": 0
+  },
+  "POL3029": {
+   "prior_claims_24m": 0
+  },
+  "POL3030": {
+   "prior_claims_24m": 0
+  },
+  "POL3031": {
+   "prior_claims_24m": 3
+  },
+  "POL3032": {
+   "prior_claims_24m": 0
+  },
+  "POL3033": {
+   "prior_claims_24m": 0
+  },
+  "POL3034": {
+   "prior_claims_24m": 0
+  },
+  "POL3035": {
+   "prior_claims_24m": 0
+  },
+  "POL3036": {
+   "prior_claims_24m": 0
+  },
+  "POL3037": {
+   "prior_claims_24m": 3
+  },
+  "POL3038": {
+   "prior_claims_24m": 0
+  },
+  "POL3039": {
+   "prior_claims_24m": 1
+  },
+  "POL3040": {
+   "prior_claims_24m": 1
+  },
+  "POL3041": {
+   "prior_claims_24m": 1
+  },
+  "POL3042": {
+   "prior_claims_24m": 0
+  },
+  "POL3043": {
+   "prior_claims_24m": 0
+  },
+  "POL3044": {
+   "prior_claims_24m": 0
+  },
+  "POL3045": {
+   "prior_claims_24m": 3
+  },
+  "POL3046": {
+   "prior_claims_24m": 4
+  },
+  "POL3047": {
+   "prior_claims_24m": 0
+  },
+  "POL3048": {
+   "prior_claims_24m": 0
+  },
+  "POL3049": {
+   "prior_claims_24m": 0
+  },
+  "POL3050": {
+   "prior_claims_24m": 1
+  },
+  "POL3051": {
+   "prior_claims_24m": 0
+  },
+  "POL3052": {
+   "prior_claims_24m": 0
+  },
+  "POL3053": {
+   "prior_claims_24m": 0
+  },
+  "POL3054": {
+   "prior_claims_24m": 0
+  },
+  "POL3055": {
+   "prior_claims_24m": 0
+  },
+  "POL3056": {
+   "prior_claims_24m": 4
+  },
+  "POL3057": {
+   "prior_claims_24m": 0
+  },
+  "POL3058": {
+   "prior_claims_24m": 0
+  },
+  "POL3059": {
+   "prior_claims_24m": 1
+  }
+ },
+ "weather": {
+  "Penrith|2026-01-13": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-10-07": {
+   "severe_weather": true
+  },
+  "Gosford|2026-02-22": {
+   "severe_weather": true
+  },
+  "Logan|2026-02-10": {
+   "severe_weather": false
+  },
+  "Penrith|2026-07-14": {
+   "severe_weather": true
+  },
+  "Penrith|2026-03-29": {
+   "severe_weather": false
+  },
+  "Gosford|2026-01-29": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-09-13": {
+   "severe_weather": false
+  },
+  "Geelong|2026-08-08": {
+   "severe_weather": true
+  },
+  "Logan|2026-02-02": {
+   "severe_weather": false
+  },
+  "Gosford|2026-02-27": {
+   "severe_weather": false
+  },
+  "Geelong|2026-04-12": {
+   "severe_weather": false
+  },
+  "Gosford|2026-05-03": {
+   "severe_weather": true
+  },
+  "Logan|2026-10-09": {
+   "severe_weather": false
+  },
+  "Gosford|2026-08-13": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-01-04": {
+   "severe_weather": true
+  },
+  "Gosford|2026-09-06": {
+   "severe_weather": false
+  },
+  "Logan|2026-07-01": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-10-02": {
+   "severe_weather": false
+  },
+  "Penrith|2026-10-04": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-07-14": {
+   "severe_weather": true
+  },
+  "Gosford|2026-04-22": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-01-30": {
+   "severe_weather": false
+  },
+  "Geelong|2026-10-17": {
+   "severe_weather": false
+  },
+  "Gosford|2026-08-23": {
+   "severe_weather": true
+  },
+  "Gosford|2026-03-09": {
+   "severe_weather": true
+  },
+  "Geelong|2026-09-28": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-05-20": {
+   "severe_weather": true
+  },
+  "Logan|2026-05-22": {
+   "severe_weather": false
+  },
+  "Penrith|2026-02-08": {
+   "severe_weather": true
+  },
+  "Gosford|2026-01-21": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-06-20": {
+   "severe_weather": false
+  },
+  "Gosford|2026-06-06": {
+   "severe_weather": true
+  },
+  "Gosford|2026-09-18": {
+   "severe_weather": true
+  },
+  "Penrith|2026-08-11": {
+   "severe_weather": true
+  },
+  "Penrith|2026-08-12": {
+   "severe_weather": false
+  },
+  "Penrith|2026-06-03": {
+   "severe_weather": false
+  },
+  "Logan|2026-03-31": {
+   "severe_weather": false
+  },
+  "Logan|2026-04-20": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-04-12": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-07-16": {
+   "severe_weather": false
+  },
+  "Logan|2026-01-26": {
+   "severe_weather": true
+  },
+  "Logan|2026-10-08": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-05-21": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-04-29": {
+   "severe_weather": false
+  },
+  "Penrith|2026-04-16": {
+   "severe_weather": true
+  },
+  "Logan|2026-10-03": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-08-28": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-01-26": {
+   "severe_weather": false
+  },
+  "Penrith|2026-08-29": {
+   "severe_weather": true
+  },
+  "Parramatta|2026-01-11": {
+   "severe_weather": false
+  },
+  "Penrith|2026-03-25": {
+   "severe_weather": false
+  },
+  "Geelong|2026-03-03": {
+   "severe_weather": false
+  },
+  "Gosford|2026-08-24": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-02-14": {
+   "severe_weather": false
+  },
+  "Parramatta|2026-09-07": {
+   "severe_weather": true
+  },
+  "Penrith|2026-05-04": {
+   "severe_weather": false
+  },
+  "Geelong|2026-07-08": {
+   "severe_weather": true
+  },
+  "Gosford|2026-04-29": {
+   "severe_weather": true
+  },
+  "Gosford|2026-09-26": {
+   "severe_weather": false
+  }
+ }
+}
