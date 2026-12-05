@@ -1,0 +1,1 @@
+{"min_precision": 0.75, "min_recall": 0.75, "min_schema_valid": 1.0, "min_evidence_coverage": 0.95, "max_fast_track_of_true_fraud": 0, "max_flag_rate_drift": 0.10}

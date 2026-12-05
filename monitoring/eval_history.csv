@@ -1,0 +1,2 @@
+run_at,n,precision,recall,schema_valid,evidence_coverage,fast_track_of_true_fraud,flag_rate,guardrail_interventions,model
+2026-12-05T22:55:06,60,0.786,0.846,1.0,1.0,0,0.233,0,MockModel
